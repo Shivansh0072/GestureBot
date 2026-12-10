@@ -1,6 +1,6 @@
 # GestureBot
 
-A computer-vision project exploring touchless laptop navigation using hand gestures.
+A Python computer-vision project for real-time hand tracking and gesture-based laptop interaction.
 
 ## Project structure
 
