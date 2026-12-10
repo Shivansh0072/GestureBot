@@ -1,6 +1,6 @@
 # GestureBot
 
-A Python computer-vision project for real-time hand tracking and gesture-based laptop interaction.
+A Python computer vision project for real time hand tracking and gesture based laptop interaction.
 
 ## Project structure
 
