@@ -1,0 +1,19 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local data and model files
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+.env
