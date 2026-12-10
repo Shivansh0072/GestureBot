@@ -17,3 +17,17 @@ models/*
 .DS_Store
 Thumbs.db
 .env
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Personal gesture dataset
+data/images/**/*.jpg
+data/images/**/*.png
+data/landmarks/*.csv
+
+# Editor files
+.vscode/
+.env
